@@ -1,0 +1,1 @@
+Welcome to the Mustang television wiki. Here we will have in depth articles explaining how to do pretty much everything in the studio. If for some reason you encounter an issue that isnt helped here, feel free to email us at vhstelevision@gmail.com
