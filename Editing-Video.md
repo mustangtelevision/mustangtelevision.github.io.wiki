@@ -1,0 +1,1 @@
+After you are finished shooting your video, be it finished or otherwise, you can import your data and start editing your project in Premiere Pro CC. To open the program simply look for the purple square that has the letters PR inside.![Premiere Pro CC Logo](https://en.wikipedia.org/wiki/Adobe_Premiere_Pro#/media/File:Adobe_Premiere_Pro_Logo.svg)
